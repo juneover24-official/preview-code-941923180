@@ -1,15 +1,8 @@
 {
   "qq_number": "941923180",
   "group_number": "1129625088",
-  "updated_at": "2026-12-07T13:58:47+00:00",
+  "updated_at": "2026-12-07T13:58:53+00:00",
   "skins": [
-    {
-      "name": "茹の掉落2",
-      "file": "茹の掉落2.bdi",
-      "thumb": "茹の掉落2.bdi_py_26_light_thumb.png",
-      "full": "茹の掉落2.bdi_py_26_light_thumb.png",
-      "file_id": "d889a1a351a6ab0ddf1850ffada1f6d6"
-    },
     {
       "name": "茹の背包小妹",
       "file": "茹の掉落1.bds",
@@ -30,6 +23,13 @@
       "thumb": "茹の掉落2.bds_py_26_light_thumb.png",
       "full": "茹の掉落2.bds_py_26_light_thumb.png",
       "file_id": "2b7aaa3b3fcb7223841b2877edd95586"
+    },
+    {
+      "name": "茹の掉落2",
+      "file": "茹の掉落2.bdi",
+      "thumb": "茹の掉落2.bdi_py_26_light_thumb.png",
+      "full": "茹の掉落2.bdi_py_26_light_thumb.png",
+      "file_id": "d889a1a351a6ab0ddf1850ffada1f6d6"
     }
   ]
 }
