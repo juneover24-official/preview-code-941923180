@@ -1,7 +1,7 @@
 {
   "qq_number": "941923180",
   "group_number": "1129625088",
-  "updated_at": "2026-12-07T13:58:29+00:00",
+  "updated_at": "2026-12-07T13:58:47+00:00",
   "skins": [
     {
       "name": "茹の掉落2",
@@ -23,6 +23,13 @@
       "thumb": "茹の掉落1.bdi_py_26_light_thumb.png",
       "full": "茹の掉落1.bdi_py_26_light_thumb.png",
       "file_id": "f6711a703770ccb0411bc5cdbeba794b"
+    },
+    {
+      "name": "茹の掉落2",
+      "file": "茹の掉落2.bds",
+      "thumb": "茹の掉落2.bds_py_26_light_thumb.png",
+      "full": "茹の掉落2.bds_py_26_light_thumb.png",
+      "file_id": "2b7aaa3b3fcb7223841b2877edd95586"
     }
   ]
 }
