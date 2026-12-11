@@ -1,7 +1,7 @@
 {
   "qq_number": "941923180",
   "group_number": "1129625088",
-  "updated_at": "2026-12-08T16:21:30+00:00",
+  "updated_at": "2026-12-11T08:30:55+00:00",
   "skins": [
     {
       "name": "茹の背包小妹",
@@ -135,6 +135,13 @@
       "thumb": "茹の第四套柠.bdi_py_26_light_thumb.png",
       "full": "茹の第四套柠.bdi_py_26_light_thumb.png",
       "file_id": "765a7cfb55c3fa5d577258d0cce8528d"
+    },
+    {
+      "name": "茹の轻松熊",
+      "file": "茹の第四套依.bds",
+      "thumb": "茹の第四套依.bds_py_26_light_thumb.png",
+      "full": "茹の第四套依.bds_py_26_light_thumb.png",
+      "file_id": "d7a1c8d554e324b712306682e8a7d91a"
     }
   ]
 }
